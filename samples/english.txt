@@ -1,0 +1,9 @@
+Alice: Good morning everyone, let's get started with today's stand-up.
+Bob: Morning. I finished refactoring the authentication module last week.
+Alice: Thanks, Bob. How is the test coverage looking?
+Bob: All existing tests pass, and I added five new cases. Coverage went from 78% to 85%.
+Alice: Nice work. For next sprint we want to start the login history screen, so I'd like to ask Bob for a design review.
+Bob: Sure, I'll bring a first draft by Thursday.
+Alice: Thanks. Also, please set up a final sync meeting with the QA team for next Tuesday's release.
+Bob: Got it, I'll book the time today.
+Alice: Great, thanks everyone — have a good week.

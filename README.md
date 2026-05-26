@@ -188,10 +188,10 @@ node index.js --help
 # Fast: 公開 URL の音声/動画を同期文字起こし
 node index.js scribe-fast \
   --url https://storage.googleapis.com/example/audio.mp4 \
-  --lang ja-JP --format vtt
+  --lang ja-JP --format json
 
 # Batch: S3 prefix（input/）の音声を一括文字起こし → S3 prefix（output/）に出力
-node index.js scribe-batch --lang ja-JP --format vtt --ref scribe-001
+node index.js scribe-batch --lang ja-JP --format json --ref scribe-001
 
 # 状態確認
 node index.js scribe-status <jobId> --files
@@ -243,7 +243,7 @@ node index.js summarize-status <jobId> --files
 
 ```bash
 node index.js scribe-batch \
-  --lang ja-JP --format vtt \
+  --lang ja-JP --format json \
   --webhook https://your-host.example.com/webhook \
   --webhook-secret your-shared-secret
 ```

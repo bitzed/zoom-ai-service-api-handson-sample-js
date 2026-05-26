@@ -1,6 +1,5 @@
 node_modules/
 .env
-samples/
 audiosample/
 package-lock.json
 .DS_Store
